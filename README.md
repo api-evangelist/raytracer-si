@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RayTrace is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://raytracer.si/
+RayTrace provides an evidence layer for AI systems, monitoring every network call, file access, and command execution to ensure compliance with user-defined boundaries. The platform offers cloud and local sandbox environments, detailed audit logs, and real-time alerts, helping developers and enterprises trust AI behavior. It integrates with popular AI models and supports CLI tools for easy adoption, emphasizing transparency and security in AI operations.
+
+**Areas:** Company · AI · Security · Monitoring · Sandbox
+
+## RayTrace on APIs.io
+
+Everything profiled for RayTrace is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/raytracer-si/](https://apis.io/providers/raytracer-si/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [RayTrace API](https://apis.io/apis/raytracer-si/raytrace-api/) — RayTrace API provides evidence layer for AI systems as documented in the API reference.
+- [RayTrace API](https://apis.io/apis/raytracer-si/raytracer-si-api/) — RayTrace API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1SandboxesIdModelResponse](https://apis.io/schemas/raytracer-si/raytracer-si-get-v1-sandboxes-id-model-response/)
+- [GetV1SandboxesIdUsageResponse](https://apis.io/schemas/raytracer-si/raytracer-si-get-v1-sandboxes-id-usage-response/)
+- [GetV1UsageResponse](https://apis.io/schemas/raytracer-si/raytracer-si-get-v1-usage-response/)
+- [PatchV1SandboxesIdModelResponse](https://apis.io/schemas/raytracer-si/raytracer-si-patch-v1-sandboxes-id-model-response/)
+- [PostV1SandboxesIdBranchRequest](https://apis.io/schemas/raytracer-si/raytracer-si-post-v1-sandboxes-id-branch-request/)
+- [PostV1SandboxesRequest](https://apis.io/schemas/raytracer-si/raytracer-si-post-v1-sandboxes-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Raytracer Si Context](https://apis.io/jsonld/raytracer-si/raytracer-si-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RayTrace API Rules](https://apis.io/rules/raytracer-si/raytracer-si-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RayTrace Domain Security](https://apis.io/security/raytracer-si/raytracer-si-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RayTrace Plans Pricing](https://apis.io/plans/raytracer-si/raytracer-si-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://raytracer.si/)
+- [Documentation](https://docs.raytracer.si/)
+- [Getting started](https://docs.raytracer.si/quickstart)
+- [Pricing](https://www.raytracer.si/pricing.html)
+- [Privacy policy](https://docs.raytracer.si/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.1** — developing · rubric 0.30.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 55.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 32.3 |
+
+**Agent readiness 26.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 8.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/raytracer-si/](https://apis.io/providers/raytracer-si/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RayTrace: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/raytracer-si/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
